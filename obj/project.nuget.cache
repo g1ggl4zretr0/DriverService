@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "3ljq4LCjQjs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\g1ggl\\Desktop\\Driver Service\\DriverService.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\g1ggl\\.nuget\\packages\\microsoft.netcore.platforms\\1.1.0\\microsoft.netcore.platforms.1.1.0.nupkg.sha512",
+    "C:\\Users\\g1ggl\\.nuget\\packages\\netstandard.library\\1.6.1\\netstandard.library.1.6.1.nupkg.sha512",
+    "C:\\Users\\g1ggl\\.nuget\\packages\\sharpdx\\4.2.0\\sharpdx.4.2.0.nupkg.sha512",
+    "C:\\Users\\g1ggl\\.nuget\\packages\\sharpdx.directinput\\4.2.0\\sharpdx.directinput.4.2.0.nupkg.sha512"
+  ],
+  "logs": []
+}
